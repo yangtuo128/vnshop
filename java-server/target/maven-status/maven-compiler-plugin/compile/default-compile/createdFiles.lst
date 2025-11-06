@@ -1,0 +1,6 @@
+com\vnshop\service\impl\ProductServiceImpl.class
+com\vnshop\JavaServerApplication.class
+com\vnshop\service\ProductService.class
+com\vnshop\entity\Product.class
+com\vnshop\controller\ProductController.class
+com\vnshop\repository\ProductRepository.class
